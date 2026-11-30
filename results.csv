@@ -1,0 +1,96 @@
+no,question,tool_steps,has_sources,failed,seconds,answer,correct_Y_or_N (fill manually)
+1,What are the latest uses of AI in farming?,4,True,False,12.8,"Artificial intelligence is transforming modern farming through advanced precision agriculture practices that maximize crop yields while conserving resources. Key applications include real-time crop surveillance and monitoring to track plant health, soil conditions, and water requirements. Farmers increasingly rely on machine learning algorithms for accurate yield forecasting and managing sustainable practices like smart irrigation. Additionally, AI-powered systems excel at early weed, pest, and disease detection, enabling targeted interventions. Cutting-edge agricultural robotics are also being deployed for automated tasks, streamlining production fields. These digital twin architectures and tools allow growers to optimize inputs and customize management decisions effectively.
+
+Sources:
+- https://www.sciencedirect.com/science/article/pii/S2666154325001334
+- https://www.sciencedirect.com/science/article/pii/S2772375525008093
+- https://link.springer.com/article/10.1007/s44279-025-00220-9",
+2,What is retrieval-augmented generation (RAG)?,5,True,False,30.9,"Retrieval-Augmented Generation (RAG) is a technique used to optimize large language model (LLM) output by having the model reference an authoritative knowledge base outside of its original training data before generating a response. Because LLM training data is static and can sometimes produce outdated or false information, RAG helps redirect the model to retrieve relevant information from pre-determined, authoritative sources. This approach extends the capabilities of LLMs to specific domains and internal knowledge bases without requiring costly model retraining. Organizations use RAG because it provides a cost-effective way to keep generative AI models updated with current information while enhancing user trust through source citations. 
+
+Sources:
+- https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+3,Who won the most recent Cricket World Cup?,2,True,False,8.5,"The most recent edition of the ICC Men's Cricket World Cup, held in 2023 and hosted by India, was won by Australia. In the final match of the tournament, the Australian team defeated the host nation, India, to capture their record-extending sixth World Cup title. Australia is the most successful team in the competition's history, having also won previous tournaments in 1987, 1999, 2003, 2007, and 2015. 
+
+Sources:
+- https://en.wikipedia.org/wiki/List_of_Cricket_World_Cup_finals",
+4,What is the difference between supervised and unsupervised learning?,3,True,False,19.3,"The fundamental difference between supervised and unsupervised learning lies in the type of data they use. Supervised learning relies on labeled data sets, meaning the model is trained using both input data and corresponding desired output responses. This approach enables the algorithm to measure its accuracy and learn over time to classify data or predict outcomes. In contrast, unsupervised learning involves training models with unlabeled data sets without any human intervention. Instead of predicting a specific target outcome, unsupervised algorithms independently analyze and cluster the raw data to discover hidden patterns, structures, or relationships. Overall, supervised learning excels in predictive tasks with known outcomes, whereas unsupervised learning is ideal for exploratory tasks like market segmentation or clustering.
+
+Sources:
+- https://www.ibm.com/think/topics/supervised-vs-unsupervised-learning",
+5,What are the main causes of overfitting in machine learning?,3,True,False,21.1,"Overfitting in machine learning occurs when a model learns the training data too well, memorizing random noise and irrelevant patterns instead of the underlying trend. This causes the model to perform exceptionally well on training data while failing to generalize to new, unseen data. The two primary causes of overfitting are overly complex models and unrepresentative training data. An overly complex model, such as one with too many parameters or high-degree polynomials, possesses the capacity to fit accidental fluctuations in the training set rather than the true signal. Additionally, using a small, biased, or noisy training dataset that fails to adequately capture the broader real-world distribution can easily mislead the algorithm. Consequently, the model becomes too specialized to its initial inputs and loses its predictive power in practical scenarios.
+
+Sources:
+- https://developers.google.com/machine-learning/crash-course/overfitting/overfitting
+- https://www.geeksforgeeks.org/machine-learning/how-to-avoid-overfitting-in-machine-learning/",
+6,What is the current population of India?,2,True,False,9.3,"India's current population is estimated to be approximately 1.46 billion people. According to United Nations Population Fund (UNFPA) data, the total population for India reached around 1.464 billion in 2025. This massive figure makes India the most populous country in the world, surpassing China. Its population continues to grow at an annual rate of roughly 0.8% to 0.9%. Consequently, India accounts for nearly 18% of the total global population. 
+
+Sources:
+- https://www.unfpa.org/data/world-population/IN
+- https://www.worldometers.info/world-population/india-population/",
+7,What is LangGraph used for?,3,True,False,11.7,"LangGraph is an agent runtime and low-level orchestration framework used to build reliable, stateful AI applications and complex workflows with large language models. It allows developers to design customizable control flows, such as single-agent, multi-agent, and hierarchical agent architectures, featuring loops, conditional branching, and parallel execution. The framework provides built-in persistence to store conversation history and maintain context across multiple sessions. It also supports human-in-the-loop capabilities, allowing developers to guide, moderate, and approve agent actions in real time. Additionally, LangGraph features native token-by-token streaming to display an agent's reasoning process and actions transparently to users. 
+
+Sources:
+- https://www.langchain.com/langgraph
+- https://docs.langchain.com/oss/python/langchain/multi-agent/custom-workflow",
+8,How does the Elbow Method work in K-Means clustering?,2,True,False,6.5,"The Elbow Method is a heuristic used to determine the optimal number of clusters ($k$) in a K-Means clustering dataset. It works by running the clustering algorithm for a range of $k$ values and calculating a metric of variation, most commonly the within-cluster sum of squares (WCSS) or inertia. Inertia measures the sum of squared distances from each data point to its assigned cluster center. As $k$ increases, inertia naturally decreases because smaller clusters are tighter and closer to their centroids. When these values are plotted on a line graph—with the number of clusters on the x-axis and inertia on the y-axis—the curve typically drops sharply at first and then flattens out. The point on this curve where the rate of decrease abruptly shifts creates a bend resembling an ""elbow."" This bend represents the optimal number of clusters, indicating a point of diminishing returns where adding more clusters no longer significantly improves the model's fit.
+
+Sources:
+- https://en.wikipedia.org/wiki/Elbow_method_(clustering)
+- https://www.geeksforgeeks.org/machine-learning/elbow-method-for-optimal-value-of-k-in-kmeans/",
+9,What are the health benefits of regular exercise?,5,True,False,15.2,"Regular exercise offers numerous health benefits that are difficult to ignore regardless of age, sex, or physical ability. Physical activity helps control body weight by burning calories and preventing excess weight gain. It also helps combat many health conditions and diseases, including metabolic syndrome, high blood pressure, type 2 diabetes, depression, anxiety, and many types of cancer. Furthermore, regular physical activity improves cardiovascular health by boosting high-density lipoprotein (HDL) cholesterol while decreasing unhealthy triglycerides. Exercise delivers oxygen and nutrients to tissues, helping the cardiovascular system work more efficiently and boosting overall energy levels. Additionally, physical activity promotes better sleep, enhances cognitive function, and can improve mood by stimulating various brain chemicals. 
+
+Sources:
+- https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20048389
+- https://www.cdc.gov/physical-activity-basics/health-benefits/adults.html
+- https://www.cdc.gov/physical-activity-basics/benefits/index.html",
+10,What is the James Webb Space Telescope designed to study?,2,True,False,8.7,"The James Webb Space Telescope is an infrared-optimized space observatory designed to study every phase of cosmic history. Its high-resolution instruments allow scientists to capture light from the very first galaxies formed after the Big Bang. Additionally, the telescope is built to measure star formation rates, map gas and dust within galaxies, and investigate dark matter. It also observes the physical and chemical properties of planetary systems, including planets within our own solar system and exoplanets orbiting distant stars.
+
+Sources:
+- https://en.wikipedia.org/wiki/James_Webb_Space_Telescope
+- https://science.nasa.gov/mission/webb/science-overview/science-explainers/science-with-webb/",
+11,What is the difference between Python lists and tuples?,3,True,False,12.5,"The primary difference between Python lists and tuples is that lists are mutable, meaning their elements can be modified, added, or removed after creation. In contrast, tuples are immutable, so once they are defined, their contents cannot be changed. Syntactically, lists are created using square brackets `[]`, whereas tuples are written using parentheses `()`. Because tuples are immutable, they generally consume less memory and offer slight performance advantages in iteration speed compared to lists. This immutability also makes tuples ideal for fixed collections of data where you want to prevent accidental modifications. Lists, however, are more flexible and provide a wider variety of built-in methods for dynamic data manipulation.
+
+Sources:
+- https://www.geeksforgeeks.org/python/python-difference-between-list-and-tuple/",
+12,What are the latest trends in electric vehicles in India?,4,True,False,15.3,"The Indian electric vehicle (EV) market is experiencing rapid growth, driven by supportive government policies, rising fuel costs, and expanding charging infrastructure. Two-wheelers and three-wheelers continue to dominate the market, accounting for the vast majority of total EV sales volume. Battery electric vehicles (BEVs) are the primary choice among consumers due to their high efficiency and zero emissions. Meanwhile, the electric passenger car segment is expanding significantly, bolstered by greater model availability, enhanced comfort, and luxury options. Additionally, sales of luxury electric vehicles have surged, reflecting growing high-end consumer demand. Overall, the market is on a strong trajectory toward achieving ambitious long-term clean mobility targets.
+
+Sources:
+- https://www.ibef.org/industry/electric-vehicle
+- https://www.fortunebusinessinsights.com/india-electric-vehicle-market-106623",
+13,What is a transformer model in AI?,2,True,False,7.7,"A transformer model is a deep learning neural network architecture introduced in a 2017 research paper titled ""Attention Is All You Need."" Unlike older architectures that process data sequentially word by word, transformers rely on a multi-head attention mechanism that analyzes all parts of an input sequence simultaneously. This ability allows the model to effectively understand the context and relationships between words or elements regardless of their distance from one another. Input data, such as text, images, or audio, is first converted into tokens and embeddings before being processed by the network. Transformers are most prominently associated with large language models and natural language processing tasks, though they are also widely used in computer vision and audio recognition.
+
+Sources:
+- https://en.wikipedia.org/wiki/Transformer_(deep_learning)
+- https://www.ibm.com/think/topics/transformer-model
+- https://hai.stanford.edu/ai-definitions/what-is-a-transformer",
+14,How does UPI work in India?,2,True,False,8.1,"The Unified Payments Interface (UPI) is a real-time digital payment system developed by the National Payments Corporation of India (NPCI) that facilitates instant money transfers between bank accounts. To use the system, a user first downloads a UPI-enabled mobile app and links their bank account to create a unique Virtual Payment Address (VPA), or UPI ID. When initiating a transaction, the user can either scan a QR code, enter the recipient’s mobile number, or type their VPA. To authorize and secure the transfer, the user inputs a confidential 4- or 6-digit UPI PIN. Once authenticated, the app routes the payment request through the UPI server to securely communicate between the sender's and receiver's banks. The funds are then transferred instantly, and both parties receive real-time notification of the transaction's success or failure.
+
+Sources:
+- https://en.wikipedia.org/wiki/Unified_Payments_Interface
+- https://razorpay.com/blog/what-is-upi-and-how-it-works/",
+15,What is the capital of Australia?,2,True,False,10.7,"The capital of Australia is Canberra. Located in the Australian Capital Territory, it is the country's largest inland city. Canberra was chosen and established as the national capital in the early 20th century as a compromise between Sydney and Melbourne, Australia's two largest cities. As a planned city, its layout was designed by American architects Walter Burley Griffin and Marion Mahony Griffin. It serves as the seat of the Australian government and houses major national institutions like Parliament House and the High Court.
+
+Sources:
+- https://en.wikipedia.org/wiki/Capital_of_Australia",
+16,What are common uses of the Pandas library?,4,True,False,15.0,"The Pandas library in Python is primarily used for data manipulation, analysis, and cleaning tasks. It provides high-performance, easy-to-use data structures like DataFrames and Series to handle structured tabular data efficiently. Common applications include reading and writing various file formats, such as CSV, Excel, JSON, and SQL databases. Developers and data scientists use Pandas to clean messy datasets by handling missing values, filtering rows, and dropping duplicates. It also facilitates data transformation through grouping, merging, joining, and reshaping datasets. Additionally, Pandas is widely applied in time series analysis, statistical calculations, and preparing data for machine learning models.
+
+Sources:
+- https://www.geeksforgeeks.org/pandas/introduction-to-pandas-in-python/
+- https://pandas.pydata.org/docs/user_guide/10min.html",
+17,What is climate change and what causes it?,3,True,False,12.3,"Climate change refers to any long-term shift in Earth's climate, encompassing widespread changes in temperature, precipitation patterns, and other atmospheric conditions. The primary driver of the global warming trend observed since the mid-20th century is human activity. Specifically, the burning of fossil fuels such as coal, oil, and gas releases greenhouse gases into the atmosphere. These gases—including carbon dioxide, methane, and nitrous oxide—intensify the natural greenhouse effect by trapping heat that would otherwise escape into space. While natural factors like solar energy and volcanic activity also influence the climate, scientists agree that industrial emissions and modern human activities are overwhelmingly responsible for the rapid warming of the planet.
+
+Sources:
+- https://science.nasa.gov/climate-change/causes/",
+18,What is agentic AI?,2,True,False,8.1,"Agentic AI refers to artificial intelligence systems capable of autonomous action, goal-driven behavior, and independent decision-making with limited human supervision. Unlike traditional or generative AI models that rely entirely on constant human prompts and predefined constraints, agentic AI systems can perceive their environment, plan multistep solutions, and adapt as they work. These systems are powered by machine learning models and large language models that mimic human reasoning to solve complex problems in real time. They can also interact with external tools, query databases, and use application programming interfaces to accomplish tasks. Furthermore, agentic AI can function as multiagent systems where specialized individual agents coordinate their efforts to fulfill broader organizational or operational objectives. 
+
+Sources:
+- https://www.ibm.com/think/topics/agentic-ai",
+19,What is the Silhouette Score in clustering?,3,True,False,11.1,"The Silhouette Score is a metric used in machine learning to evaluate the quality and consistency of clusters produced by algorithms like K-Means. It measures how similar a data point is to its own cluster, known as cohesion, compared to other distinct clusters, known as separation. The score for each individual data point is calculated using its mean intra-cluster distance and its mean nearest-cluster distance. The overall silhouette score is then computed by averaging these values across the entire dataset. Resulting scores range from -1 to +1, where a high positive value indicates that points are well matched to their own group and well separated from neighboring groups. A value near zero indicates overlapping clusters, while a negative value suggests that points may have been assigned to the wrong clusters. 
+
+Sources:
+- https://en.wikipedia.org/wiki/Silhouette_(clustering)",
+20,What are the benefits of using Git for projects?,3,True,False,13.2,"Using Git for projects offers distributed version control, meaning every developer maintains a complete local copy of the project's history. This structure allows team members to work independently, make commits, and develop offline without relying constantly on a central server. Git also provides powerful branching and merging capabilities that create isolated environments for new features. These flexible workflows enable smooth collaboration across individuals and teams, preventing conflicts while working on the same codebase. Additionally, Git tracks every change made over time, allowing users to easily maintain multiple versions and revert to previous states when necessary. Its fast performance and widespread adoption make it an essential tool for modern software development.
+
+Sources:
+- https://www.geeksforgeeks.org/git/the-pros-and-cons-of-using-git-for-your-projects/
+- https://about.gitlab.com/topics/version-control/what-is-git-version-control/",
